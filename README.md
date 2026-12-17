@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Kalpana Mishra</h1>
 
 <h3 align="center">
-  🎓 IT Graduate | Aspiring Software Developer | Full Stack Developer
+  🎓 IT Graduate | Aspiring Software Developer |
 </h3>
 
 <p align="center">
