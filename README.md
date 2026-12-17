@@ -67,21 +67,6 @@ Hello! I'm **Kalpana Mishra**, an Information Technology graduate passionate abo
 
 <!-- Replace examples with your actual project repositories -->
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=kalpana-tech04&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=kalpana-tech04&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kalpana-tech04&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🐍 GitHub Contribution Graph
 
 <p align="center">
