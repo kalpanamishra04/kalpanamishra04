@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Information+Technology+Graduate;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Learning+Today+Building+Tomorrow" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3550&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Information+Technology+Graduate;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Learning+Today+Building+Tomorrow" />
 </p>
 
 <p align="center">
@@ -66,14 +66,6 @@ Hello! I'm **Kalpana Mishra**, an Information Technology graduate passionate abo
 | Python Project | Programming and problem-solving | Python |
 
 <!-- Replace examples with your actual project repositories -->
-
-## 🐍 GitHub Contribution Graph
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kalpana-tech04/kalpana-tech04/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</p>
-
----
 
 ## 🏆 GitHub Achievements
 
