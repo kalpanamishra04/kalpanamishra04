@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3550&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Information+Technology+Graduate;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Learning+Today+Building+Tomorrow" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Information+Technology+Graduate;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Learning+Today+Building+Tomorrow" />
 </p>
 
 <p align="center">
