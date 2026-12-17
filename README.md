@@ -35,9 +35,9 @@ Hello! I'm **Kalpana Mishra**, an Information Technology graduate passionate abo
 
 **Information Technology Graduate**
 
-- Degree: [Your Degree Name]
-- College: [Your College Name]
-- Graduation Year: [Your Graduation Year]
+- Degree: [BSCIT]
+- College: [SDSM College]
+- Graduation Year: [2025-26]
 
 ---
 
