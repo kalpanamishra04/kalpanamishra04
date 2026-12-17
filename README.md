@@ -1,8 +1,4 @@
-<h1 align="center">
-  <div style="
-    background: linear-gradient(135deg, #667eea, #764ba2);
-    border-radius: 15px;
-  ">
+
 <h1 align="center">Hi 👋, I'm Kalpana Mishra</h1>
 
 <h3 align="center">
